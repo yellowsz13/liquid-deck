@@ -9,7 +9,9 @@ A Windows 11 top bar and glass control panel with media controls, per-app volume
 --- 
 
 ## Preview
-
+<p align="center">
+<img width="1920" height="1080" alt="preview-bar2" src="https://github.com/user-attachments/assets/929dced9-faf7-459d-92d2-8531c0bddd1f" />
+</p>
 <p align="center">
   <img width="1920" height="1080" alt="Liquid Deck Preview 1" src="https://github.com/user-attachments/assets/9e1bc979-42d9-47e3-87f2-febcecb13df6" />
 </p>
